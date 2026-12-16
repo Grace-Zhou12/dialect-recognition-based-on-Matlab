@@ -139,4 +139,4 @@ For Primewords, provide `audio_files/` and `set1_transcript.json` under `public_
 
 ## Data licenses
 
-The source corpora retain their own terms: THCHS-30 is listed as Apache 2.0 by [OpenSLR](https://www.openslr.org/18/); Primewords is listed as CC BY-NC-ND 4.0 by [OpenSLR](https://www.openslr.org/47/); and the project-local recordings have unknown license metadata. Check each source's terms before redistributing audio or derived artifacts.
+The source corpora retain their own terms: THCHS-30 is listed as Apache 2.0 by [OpenSLR](https://www.openslr.org/18/); Primewords is listed as CC BY-NC-ND 4.0 by [OpenSLR](https://www.openslr.org/47/).
